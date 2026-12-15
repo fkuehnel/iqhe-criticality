@@ -1,0 +1,24 @@
+# Conductivity moments in the lowest Landau level
+
+The data refer to the longitudinal intraband conductivity of noninteracting, nondegenerate electrons in a delta-correlated Gaussian potential. The energy average extends over the lowest Landau level. We use the normalization of [Kuehnel, Pryadko and Dykman, Phys. Rev. B **63**, 165326 (2001)](https://doi.org/10.1103/PhysRevB.63.165326). The eight entries from $M_0$ through $M_{14}$ are the moments of [Eq. (32)](https://arxiv.org/pdf/cond-mat/0008416#page=7). The remaining seven extend the calculation through $M_{28}$.
+
+## Reading the files
+
+Each row in [moments.tsv](moments.tsv) gives the order $N$, numerator and denominator of $M_N$ in lowest terms. Read the integers as text before converting them to arbitrary-precision integers. A spreadsheet can discard thousands of digits. The last fraction begins $17{,}806{,}091.599501728793\ldots$ and has 7,525 numerator digits and 7,517 denominator digits.
+
+The files in [bins](bins/) collect signed integers by determinant $d$. In the paired column the two current insertions are contracted with each other. The unpaired column sums the other contractions. Calling these entries $P_d$ and $U_d$, respectively, we have
+
+$$
+M_N = \frac{1}{2^{N+1}}\sum_d \frac{P_d+U_d}{d^2}.
+$$
+
+For example, [m2.tsv](bins/m2.tsv) gives $(4-4/4)/8=3/8$. The [last file](bins/m28.tsv) has 8,846 rows of data. Before publication I checked the hashes of the 175 saved parts of the order-28 run, reassembled both columns and compared the integer reduction with an independent PARI/GP sum. This repository begins with the assembled columns. It omits the production checkpoints and the CUDA enumeration.
+
+## What the programs check
+
+From the top directory, `make check` runs four programs offline with the Python standard library.
+
+- [moments.py](../checks/moments.py) forms a common denominator from the least common multiple of the determinants. It checks the cancellations, the highest determinant and every reduced fraction.
+- [drift.py](../checks/drift.py) differentiates the classical velocity, evaluates the Gaussian pairings symbolically and checks the lower bound, including an equality case. It sums the quantum pairings directly through $M_4$.
+- [rise.py](../checks/rise.py) verifies the positive moment matrices through $M_{26}$, constructs the rectangular bands and checks the polynomial inequalities with rational arithmetic. The decimals bracketing $R_*$ are rational endpoints. The program also constructs the three examples in the last figure.
+- [work.py](../checks/work.py) counts the pairings and the dihedral orbits including adjacent-pair corrections. With $n=N-2m$ remaining endpoints each matrix has $1+\binom n2$ distinct choices of gaps, each with $1+\min(m,2)$ possible numbers of split marked pairs. The weighted count precedes cancellation and the combination of equal determinants in the GPU program.
