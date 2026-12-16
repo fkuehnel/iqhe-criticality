@@ -121,7 +121,7 @@ Removing the current chord allows us to use the same matrix for many insertions.
 | Reduced matrix evaluations | 1.485 trillion | 39.992 trillion |
 | Weighted updates | 607 trillion | 18.75 quadrillion |
 
-The counts include the smaller correction terms. Each update counts a weighted placement before combining equal determinants. The number of terms in the sum for $M_{30}$ is known before the sum itself has been evaluated.
+The counts include the smaller correction terms. Each update counts a weighted placement before combining equal determinants. For $M_{30}$ the 17,495 determinant sums give $143{,}324{,}850.566692717251\ldots$. The following bounds use only the moments through $M_{28}$.
 
 # Does the conductivity have to increase?
 
@@ -191,6 +191,6 @@ The difficulty persists at any finite order. For a density $g$ on the positive h
 
 Replacing the density in a sufficiently small neighborhood of zero by any bounded nonnegative profile makes an arbitrarily small change in the moments. Small changes in the weights of the chosen intervals then compensate it exactly, keeping all weights positive.
 
-A finite list of diagrams giving these derivatives can therefore constrain the shape of the absorption band very accurately and still leave the large-$s$ part of the Schwinger integral undetermined. The same will be true when $M_{30}$ becomes available.
+A finite list of diagrams giving these derivatives can therefore constrain the shape of the absorption band very accurately and still leave the large-$s$ part of the Schwinger integral undetermined. Including $M_{30}$ leaves this difficulty with us.
 
 We know how to calculate the probability for an electron to tunnel at a saddle point. What I would like to calculate is the contribution to the current correlation from an electron which has passed a great many such points and returns to the vicinity of its starting point. How does the interference of the returning waves change the absorption as $\omega$ goes to zero?

@@ -1,10 +1,10 @@
 # Conductivity moments in the lowest Landau level
 
-The data refer to the longitudinal intraband conductivity of noninteracting, nondegenerate electrons in a delta-correlated Gaussian potential. The energy average extends over the lowest Landau level. We use the normalization of [Kuehnel, Pryadko and Dykman, Phys. Rev. B **63**, 165326 (2001)](https://doi.org/10.1103/PhysRevB.63.165326). The eight entries from $M_0$ through $M_{14}$ are the moments of [Eq. (32)](https://arxiv.org/pdf/cond-mat/0008416#page=7). The remaining seven extend the calculation through $M_{28}$.
+The data refer to the longitudinal intraband conductivity of noninteracting, nondegenerate electrons in a delta-correlated Gaussian potential. The energy average extends over the lowest Landau level. We use the normalization of [Kuehnel, Pryadko and Dykman, Phys. Rev. B **63**, 165326 (2001)](https://doi.org/10.1103/PhysRevB.63.165326). The eight entries from $M_0$ through $M_{14}$ are the moments of [Eq. (32)](https://arxiv.org/pdf/cond-mat/0008416#page=7). Eight additional moments extend the calculation through $M_{30}$.
 
 ## Reading the files
 
-Each row in [moments.tsv](moments.tsv) gives the order $N$, numerator and denominator of $M_N$ in lowest terms. Read the integers as text before converting them to arbitrary-precision integers. A spreadsheet can discard thousands of digits. The last fraction begins $17{,}806{,}091.599501728793\ldots$ and has 7,525 numerator digits and 7,517 denominator digits.
+Each row in [moments.tsv](moments.tsv) gives the order $N$, numerator and denominator of $M_N$ in lowest terms. Read the integers as text before converting them to arbitrary-precision integers. A spreadsheet can discard thousands of digits. The fraction for $M_{28}$ begins $17{,}806{,}091.599501728793\ldots$ and has 7,525 numerator digits and 7,517 denominator digits.
 
 The files in [bins](bins/) collect signed integers by determinant $d$. In the paired column the two current insertions are contracted with each other. The unpaired column sums the other contractions. Calling these entries $P_d$ and $U_d$, respectively, we have
 
@@ -12,7 +12,9 @@ $$
 M_N = \frac{1}{2^{N+1}}\sum_d \frac{P_d+U_d}{d^2}.
 $$
 
-For example, [m2.tsv](bins/m2.tsv) gives $(4-4/4)/8=3/8$. The [last file](bins/m28.tsv) has 8,846 rows of data. Before publication I checked the hashes of the 175 saved parts of the order-28 run, reassembled both columns and compared the integer reduction with an independent PARI/GP sum. This repository begins with the assembled columns. It omits the production checkpoints and the CUDA enumeration.
+For example, [m2.tsv](bins/m2.tsv) gives $(4-4/4)/8=3/8$. The [order-28 file](bins/m28.tsv) has 8,846 rows of data. Before publication I checked the hashes of the 175 saved parts of the order-28 run, reassembled both columns and compared the integer reduction with an independent PARI/GP sum. This repository begins with the assembled columns. It omits the production checkpoints and the CUDA enumeration.
+
+At order 30 the calculation combined the two current contributions before storage. The [order-30 file](bins/m30.tsv) therefore gives a single signed integer $P_d+U_d$ per determinant. The 17,495 signed sums give $M_{30}=143{,}324{,}850.566692717251\ldots$. The reduced numerator has 14,889 digits and the denominator has 14,881. I checked all 2,351 parts and reduced the sum both by adding fractions and by forming a common denominator. An independent PARI/GP sum gave the same fraction.
 
 ## What the programs check
 

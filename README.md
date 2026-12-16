@@ -12,7 +12,7 @@ Through $M_{26}$ one can still fit a conductivity which decreases monotonically 
 | Reduced matrix evaluations | 1.485 trillion | 39.992 trillion |
 | Weighted updates | 607 trillion | 18.75 quadrillion |
 
-The counts include all correction terms. I will add the exact value of $M_{30}$ as soon as the full sum has been checked.
+The counts include all correction terms. The [exact fractions](data/moments.tsv) now extend through $M_{30}=143{,}324{,}850.566692717251\ldots$. The six-page note gives the bounds obtained from the first fifteen moments.
 
 ## Reproducing the results
 
