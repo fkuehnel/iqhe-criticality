@@ -18,9 +18,10 @@ At order 30 the calculation combined the two current contributions before storag
 
 ## What the programs check
 
-From the top directory, `make check` runs four programs offline with the Python standard library.
+From the top directory, `make check` runs five programs offline with the Python standard library.
 
 - [moments.py](../checks/moments.py) forms a common denominator from the least common multiple of the determinants. It checks the cancellations, the highest determinant and every reduced fraction.
+- [localization.py](../checks/localization.py) recovers the Jacobi coefficients from the exact fractions, reproduces the [predictions](../localization-hypothesis.md#predicting-the-next-moment) and checks where iterating the prediction first gives a negative squared coefficient.
 - [drift.py](../checks/drift.py) differentiates the classical velocity, evaluates the Gaussian pairings symbolically and checks the lower bound, including an equality case. It sums the quantum pairings directly through $M_4$.
 - [rise.py](../checks/rise.py) verifies the positive moment matrices through $M_{26}$, constructs the rectangular bands and checks the polynomial inequalities with rational arithmetic. The decimals bracketing $R_*$ are rational endpoints. The program also constructs the three examples in the last figure.
 - [work.py](../checks/work.py) counts the pairings and the dihedral orbits including adjacent-pair corrections. With $n=N-2m$ remaining endpoints each matrix has $1+\binom n2$ distinct choices of gaps, each with $1+\min(m,2)$ possible numbers of split marked pairs. The weighted count precedes cancellation and the combination of equal determinants in the GPU program.

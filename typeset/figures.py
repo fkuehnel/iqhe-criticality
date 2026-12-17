@@ -219,6 +219,69 @@ def primitive():
     end('primitive')
 
 
+def current_chain():
+    begin(144)
+    left, gap = 92, 130
+    path(f'M{left} 64 H742', MUTE, 2.5)
+    path('M742 64 H802', MUTE, 2.5, True)
+    for j, label in enumerate(('a₁', 'a₂', 'a₃', 'a₄', 'a₅')):
+        x = left + gap*j
+        text(x+gap/2, 40, label, 23, INK)
+    for j in range(6):
+        x = left + gap*j
+        dot(x, 64, RED if j == 0 else TEAL, 12)
+        text(x, 103, 'Current' if not j else str(j), 20, RED if not j else INK)
+    text(473, 129, 'Successive steps of orthogonalization', 17, MUTE)
+    end('current-chain')
+
+
+def localization():
+    from localization import coefficients, curvature
+    from moments import table
+    b = coefficients(table()[:16])
+    begin(306)
+    text(26, 31, 'Odd and even coefficients after subtracting the linear growth', 22, INK, 'start', 700)
+    x = lambda n: 112 + 91*(n-9)
+    y = lambda r: 244 - 695*(float(r)-1.10)
+    for r in (1.10, 1.15, 1.20, 1.25, 1.30, 1.35):
+        path(f'M81 {y(r)} H687')
+        text(67, y(r)+6, f'{r:.2f}', 17, MUTE, 'end')
+    for n in range(9, 16):
+        text(x(n), 268, str(n), 18)
+    text(385, 295, 'Coefficient index n', 18, MUTE)
+    for first, color, label in [(9, TEAL, 'Odd'), (10, RED, 'Even')]:
+        points = [(x(n), y(b[n]-n), float(b[n]-n)) for n in range(first,16,2)]
+        path('M'+' L'.join(f'{u:.2f} {v:.2f}' for u,v,_ in points), color, 2.8)
+        for u,v,z in points:
+            if first == 9:
+                dot(u, v, color, 6)
+            else:
+                elements.append(f'<rect x="{u-5}" y="{v-5}" width="10" height="10" fill="{color}"/>')
+            text(u, y(1.275 if first==9 else 1.175)+6, f'{z:.4f}', 17, color)
+        text(710, points[-1][1]+7, label, 21, color, 'start', 700)
+    end('jacobi-offsets')
+
+    begin(313)
+    text(26, 31, 'Separation estimated from three consecutive coefficients', 22, INK, 'start', 700)
+    x = lambda n: 118 + 95*(n-9)
+    y = lambda k: 240 - 7000*(float(k)-0.19)
+    for k in (0.19, 0.20, 0.21):
+        text(63, y(k)+6, f'{k:.2f}', 17, MUTE, 'end')
+        path(f'M72 {y(k)} h10', MUTE)
+    for ref,label in [(0.215, 'Thesis'), (1/(2*2.609), 'Network')]:
+        path(f'M75 {y(ref)} H635', RED, 1.8, True)
+        text(652, y(ref)+6, f'{label}  {ref:.3f}', 18, RED, 'start')
+    points = [(x(n), y(curvature(b,n)), float(curvature(b,n))) for n in range(9,15)]
+    path('M'+' L'.join(f'{u:.2f} {v:.2f}' for u,v,_ in points), TEAL, 2.8)
+    for n,(u,v,z) in enumerate(points,9):
+        dot(u, v, TEAL, 6)
+        text(u, v+30, f'{z:.6f}', 17, TEAL)
+        text(u, 266, str(2*n+2), 18)
+    path('M75 243 H635', MUTE)
+    text(355, 295, 'Highest moment order used', 18, MUTE)
+    end('jacobi-curvature')
+
+
 if __name__ == '__main__':
     OUTPUT.mkdir(exist_ok=True)
     saddle()
@@ -227,3 +290,5 @@ if __name__ == '__main__':
     limits()
     hermite()
     primitive()
+    current_chain()
+    localization()

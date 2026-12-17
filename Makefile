@@ -8,6 +8,7 @@ check:
 	$(PYTHON) -B checks/drift.py
 	$(PYTHON) -B checks/rise.py
 	$(PYTHON) -B checks/work.py
+	$(PYTHON) -B checks/localization.py
 
 figures:
 	$(PYTHON) -B typeset/figures.py

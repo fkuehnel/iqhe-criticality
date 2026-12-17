@@ -16,7 +16,7 @@ The counts include all correction terms. The [exact fractions](data/moments.tsv)
 
 ## A hypothesis for future work
 
-[Is there a signature of integer quantum Hall localization in the conductivity moments?](localization-hypothesis.md) The odd and even coefficients of the continued fraction follow two nearly parallel lines. Their separation allowed a surprisingly accurate prediction of the next moment. Could it also tell us how the conductivity behaves as the frequency goes to zero?
+[Is there a signature of integer quantum Hall localization in the conductivity moments?](localization-hypothesis.md) In 2001 we used the localization exponent to reconstruct the conductivity. Could we go the other way and recover that exponent from the moments? The first question is whether the separation we see between odd and even orders persists.
 
 ## Reproducing the results
 
