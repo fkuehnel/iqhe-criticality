@@ -14,6 +14,10 @@ Through $M_{26}$ one can still fit a conductivity which decreases monotonically 
 
 The counts include all correction terms. The [exact fractions](data/moments.tsv) now extend through $M_{30}=143{,}324{,}850.566692717251\ldots$. The six-page note gives the bounds obtained from the first fifteen moments.
 
+## A hypothesis for future work
+
+[Is there a signature of integer quantum Hall localization in the conductivity moments?](localization-hypothesis.md) The odd and even coefficients of the continued fraction follow two nearly parallel lines. Their separation allowed a surprisingly accurate prediction of the next moment. Could it also tell us how the conductivity behaves as the frequency goes to zero?
+
 ## Reproducing the results
 
 Run `make check` with Python 3.10 or later. It starts with the signed integer sums and requires no GPU. Run `make pdf` to regenerate the figures and typeset [note.md](note.md). I used Pandoc 3.13 and Typst 0.15.1 with its bundled fonts.
