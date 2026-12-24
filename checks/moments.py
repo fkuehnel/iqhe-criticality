@@ -19,7 +19,7 @@ def table():
             n, p, q = map(int, (order, numerator, denominator))
             assert n == 2 * len(values) and p > 0 and q > 0 and gcd(p, q) == 1
             values.append(Fraction(p, q))
-        assert len(values) in (15, 16)
+        assert len(values) == 17
         return values
 
 
@@ -27,10 +27,10 @@ def reduce_bins(n):
     with (DATA / "bins" / f"m{n}.tsv").open(encoding="ascii") as source:
         rows = reader(source, delimiter="\t")
         fields = next(rows)
-        if n <= 28:
-            assert fields == ["determinant", "paired_numerator", "unpaired_numerator"]
-        else:
+        if n == 30:
             assert fields == ["determinant", "total_numerator"]
+        else:
+            assert fields == ["determinant", "paired_numerator", "unpaired_numerator"]
         bins = [tuple(map(int, row)) for row in rows]
     prev = 0
     common = 1
@@ -54,8 +54,12 @@ if __name__ == "__main__":
     for j, expected in enumerate(m):
         value, count = reduce_bins(2*j)
         assert value == expected, f"mismatch at M{2*j}"
-        if j == 14:
-            assert count == 8846
-        print(f"M{2*j:<2}  {count:>4} bins   {len(str(value.numerator)):>5} numerator digits"
-              f"   {len(str(value.denominator)):>5} denominator digits")
+        p, q = len(str(value.numerator)), len(str(value.denominator))
+        if j >= 14:
+            assert (count, p, q) == {
+                28: (8846, 7525, 7517),
+                30: (17495, 14889, 14881),
+                32: (34646, 29761, 29752),
+            }[2*j]
+        print(f"M{2*j:<2}  {count:>5} bins   {p:>5} numerator digits   {q:>5} denominator digits")
     print("All reduced fractions match.")

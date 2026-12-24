@@ -1,6 +1,6 @@
 """Jacobi coefficients, predictions and failure of constant curvature.
 
-The only inputs are the published moments through M30. All calculations
+The only inputs are the published moments through M32. All calculations
 up to the long iteration use fractions. Only the printed numbers are rounded.
 """
 from fractions import Fraction as F
@@ -70,17 +70,17 @@ def check_iteration(b):
 
 
 def main():
-    m = table()[:16]
-    assert len(m) == 16
+    m = table()
     b = coefficients(m)
     assert b[1:3] == [4*F(3,8), 4*F(281,432)]
-    for n in range(9, 16):
+    for n in range(9, len(b)):
         print(f"n={n:2d}  residual {float(b[n]-n):.9f}", end="")
-        print(f"  kappa {float(curvature(b,n)):.9f}" if n < 15 else "")
-    print("Last odd offsets above the intervening even offset",
+        print(f"  kappa {float(curvature(b,n)):.9f}" if n+1 < len(b) else "")
+    print("r13 - r14 and r15 - r14",
           float(b[13]-b[14]+1), float(b[15]-b[14]-1))
+    print("r15 - r16", float(b[15]-b[16]+1))
 
-    for k in range(10, 16):
+    for k in range(10, len(m)):
         # The target coefficient b[k] and all later ones are withheld.
         prefix = b[:k]
         lower, scale = parts(prefix)
@@ -98,8 +98,9 @@ def main():
     trial.append(predict(trial))
     assert curvature(trial, 13) == curvature(trial, 12)
     print("M30 from M26", float(forecast(trial)), "error", float(forecast(trial)-m[15]))
-    print("M32 forecast", float(forecast(b)))
-    check_iteration(b)
+    # The published forecast and the long iteration both started at M30.
+    assert round(forecast(b[:16])*1000) == 1223580828625
+    check_iteration(b[:16])
 
 
 if __name__ == "__main__":

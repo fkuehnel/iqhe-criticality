@@ -87,5 +87,7 @@ if __name__ == "__main__":
         raise SystemExit("Run without -O to enable checks.")
     work28 = counts(28)
     work30 = counts(30)
+    work32 = counts(32)
     assert work28 == (6190283353629375, 1484625109123, 607261117636317)
     assert work30 == (191898783962510625, 39992325488146, 18749142102427568)
+    assert work32 == (6332659870762850625, 1157586055487785, 616524557169964532)

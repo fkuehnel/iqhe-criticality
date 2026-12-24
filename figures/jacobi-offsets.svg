@@ -14,29 +14,32 @@
 <path d="M81 70.25 H687" stroke="#bdcfce" stroke-width="1.5" stroke-linecap="round" fill="none"/>
 <text x="67" y="76.25" text-anchor="end" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#405e6c">1.35</text>
 <text x="112" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">9</text>
-<text x="203" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">10</text>
-<text x="294" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">11</text>
-<text x="385" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">12</text>
-<text x="476" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">13</text>
-<text x="567" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">14</text>
-<text x="658" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">15</text>
+<text x="190" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">10</text>
+<text x="268" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">11</text>
+<text x="346" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">12</text>
+<text x="424" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">13</text>
+<text x="502" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">14</text>
+<text x="580" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">15</text>
+<text x="658" y="268" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">16</text>
 <text x="385" y="295" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#405e6c">Coefficient index n</text>
-<path d="M112.00 76.74 L294.00 74.39 L476.00 76.05 L658.00 79.33" stroke="#006e70" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<path d="M112.00 76.74 L268.00 74.39 L424.00 76.05 L580.00 79.33" stroke="#006e70" stroke-width="2.8" stroke-linecap="round" fill="none"/>
 <circle cx="112" cy="76.74300024386838" r="6" fill="#006e70"/>
 <text x="112" y="128.3750000000001" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">1.3407</text>
-<circle cx="294" cy="74.38903511953424" r="6" fill="#006e70"/>
-<text x="294" y="128.3750000000001" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">1.3440</text>
-<circle cx="476" cy="76.04902282062838" r="6" fill="#006e70"/>
-<text x="476" y="128.3750000000001" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">1.3417</text>
-<circle cx="658" cy="79.33208464002365" r="6" fill="#006e70"/>
-<text x="658" y="128.3750000000001" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">1.3369</text>
+<circle cx="268" cy="74.38903511953424" r="6" fill="#006e70"/>
+<text x="268" y="128.3750000000001" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">1.3440</text>
+<circle cx="424" cy="76.04902282062838" r="6" fill="#006e70"/>
+<text x="424" y="128.3750000000001" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">1.3417</text>
+<circle cx="580" cy="79.33208464002365" r="6" fill="#006e70"/>
+<text x="580" y="128.3750000000001" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">1.3369</text>
 <text x="710" y="86.33208464002365" text-anchor="start" font-size="21" font-weight="700" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">Odd</text>
-<path d="M203.00 216.85 L385.00 221.67 L567.00 225.27" stroke="#b44224" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-<rect x="198" y="211.85311472928709" width="10" height="10" fill="#b44224"/>
-<text x="203" y="197.87500000000003" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">1.1391</text>
-<rect x="380" y="216.66520307062495" width="10" height="10" fill="#b44224"/>
-<text x="385" y="197.87500000000003" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">1.1321</text>
-<rect x="562" y="220.27205632863817" width="10" height="10" fill="#b44224"/>
-<text x="567" y="197.87500000000003" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">1.1269</text>
-<text x="710" y="232.27205632863817" text-anchor="start" font-size="21" font-weight="700" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">Even</text>
+<path d="M190.00 216.85 L346.00 221.67 L502.00 225.27 L658.00 227.86" stroke="#b44224" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<rect x="185" y="211.85311472928709" width="10" height="10" fill="#b44224"/>
+<text x="190" y="197.87500000000003" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">1.1391</text>
+<rect x="341" y="216.66520307062495" width="10" height="10" fill="#b44224"/>
+<text x="346" y="197.87500000000003" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">1.1321</text>
+<rect x="497" y="220.27205632863817" width="10" height="10" fill="#b44224"/>
+<text x="502" y="197.87500000000003" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">1.1269</text>
+<rect x="653" y="222.86436834716838" width="10" height="10" fill="#b44224"/>
+<text x="658" y="197.87500000000003" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">1.1232</text>
+<text x="710" y="234.86436834716838" text-anchor="start" font-size="21" font-weight="700" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">Even</text>
 </svg>

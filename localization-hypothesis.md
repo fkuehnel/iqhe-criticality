@@ -6,7 +6,7 @@ In [our 2001 paper](https://doi.org/10.1103/PhysRevB.63.165326) Leonid Pryadko, 
 
 **Could we have recovered the exponent from the moments themselves?**
 
-Of the fifteen recurrence coefficients we can calculate, the [last seven](#what-does-one-more-moment-tell-us) fall on two nearly parallel lines. [My hypothesis](#the-hypothesis) is that their separation persists and measures how rapidly the range of conducting states shrinks.
+Of the sixteen recurrence coefficients we can calculate, the [last eight](#what-does-one-more-moment-tell-us) fall on two nearly parallel lines. [My hypothesis](#the-hypothesis) is that their separation persists and measures how rapidly the range of conducting states shrinks.
 
 ## Which electrons are still moving?
 
@@ -53,9 +53,9 @@ Each new even moment fixes one new coefficient. For example, $\Delta_1=M_2=3/8$ 
 b_n=4\Delta_n,\qquad r_n=b_n-n.
 ```
 
-![The last seven residuals. The four odd orders lie near 1.34 and the three even orders near 1.13.](figures/jacobi-offsets.svg)
+![The four odd residuals lie near 1.34 and the four even residuals near 1.13.](figures/jacobi-offsets.svg)
 
-These seven points come from the [exact moments](data/moments.tsv) through $M_{30}$. The even entry at 14 lies **0.214709** below its left neighbor and **0.209986** below its right neighbor. Both sequences drift a little.
+These eight points come from the [exact moments](data/moments.tsv) through $M_{32}$. The even entry at 14 lies **0.214709** below its left neighbor and **0.209986** below its right neighbor. The new entry at 16 lies **0.213716** below its left neighbor. Both sequences drift a little.
 
 ### Why subtract a straight line?
 
@@ -85,7 +85,7 @@ r_{2j\pm 1}-r_{2j}\longrightarrow\mu_J,
 \ \stackrel{?}{=}\ \frac{1}{2\nu}}.
 ```
 
-The value of $\nu$ must come from an independent localization measurement in the same model. [All sixteen moments](note.md#would-a-calculation-of-still-higher-order-settle-the-question) still allow both a positive and a vanishing DC response.
+The value of $\nu$ must come from an independent localization measurement in the same model. The [finite moment table](note.md#what-happens-at-very-small-frequencies) leaves the DC response undetermined.
 
 ### How a small difference accumulates
 
@@ -175,7 +175,7 @@ The moments incorporate the velocity matrix elements. They require no assumption
 
 | Independent check | What to look for |
 |:--|:--|
-| Numerical Lanczos calculation | Recover the first fifteen coefficients. Check whether the gap persists as the order, area and number of samples increase. |
+| Numerical Lanczos calculation | Recover the first sixteen coefficients. Check whether the gap persists as the order, area and number of samples increase. |
 | Direct transport | Compare the narrowing of the energy window with the gap and with an independent measurement of $\nu$. |
 | Further exact moments | Test the next prediction without fitting an exponent. |
 
@@ -208,9 +208,11 @@ While $M_{28}$ was being calculated, I asked what would happen if the odd and ev
 
 For straight lines this gives the separation exactly. Under the proposed limits it would tend to $\mu_J$.
 
-![The last six curvature estimates increase from 0.199433 to 0.212486. The two comparison levels are 0.215 and 0.192.](figures/jacobi-curvature.svg)
+![The separation estimate rises from 0.199433 to 0.212486 through order 30 and falls to 0.211724 at order 32. The two comparison levels are 0.215 and 0.192.](figures/jacobi-curvature.svg)
 
-The upper dashed line uses the rounded power from my thesis, based on $\nu\simeq2.33$. The lower dashed line uses the same conversion for the network estimate $\nu=2.609\pm0.007$ of [Dresselhaus, Sbierski and Gruzberg](https://arxiv.org/abs/2112.09847). Neither line was fitted. Fifteen coefficients cannot distinguish convergence to either value from a separation that eventually vanishes.
+Through $M_{30}$ each successive estimate in the figure was a little larger. **The next one is smaller.** With $M_{32}$ we get $\kappa_{15}=0.211724$ to six decimal places, down from $\kappa_{14}=0.212486$.
+
+The upper dashed line uses the rounded power from my thesis, based on $\nu\simeq2.33$. The lower dashed line uses the same conversion for the network estimate $\nu=2.609\pm0.007$ of [Dresselhaus, Sbierski and Gruzberg](https://arxiv.org/abs/2112.09847). Neither line was fitted. Sixteen coefficients cannot distinguish convergence to either value from a separation that eventually vanishes.
 
 Replacing the unknown $\kappa_n$ by $\kappa_{n-1}$ gives the nonlinear prediction
 
@@ -219,24 +221,25 @@ Replacing the unknown $\kappa_n$ by $\kappa_{n-1}$ gives the nonlinear predictio
 \frac{b_n^2-1+(-1)^n\kappa_{n-1}(1+b_{n-1}+b_n)}{b_{n-1}}.
 ```
 
-I chose the rule with the moments through $M_{26}$ available and recorded the prediction for $M_{28}$ before its calculation finished. The second row uses the exact $M_{28}$.
+I chose the rule with the moments through $M_{26}$ available and recorded the prediction for $M_{28}$ before its calculation finished. Each row uses the exact moments up to the preceding order. I [posted the prediction for order 32](https://github.com/fkuehnel/iqhe-criticality/blob/598862334af3a8063056b9bc9e4e574dfa386093/localization-hypothesis.md#predicting-the-next-moment) when the exact table ended at $M_{30}$.
 
 | Moment | Predicted | Calculated | Error in new coefficient |
 |:--|--:|--:|--:|
 | $M_{28}$ | 17,806,092.278003 | 17,806,091.599502 | +0.01603% |
 | $M_{30}$ | 143,324,849.279542 | 143,324,850.566693 | −0.00745% |
+| $M_{32}$ | 1,223,580,828.624940 | 1,223,580,835.693576 | −0.00955% |
 
-The error in $M_{30}$ is only **nine parts per billion**. How much did we actually predict? Write $x^k=P_k+Q$, with $Q$ of lower degree. Orthogonality gives
+The prediction for $M_{32}$ was low by **5.78 parts per billion**. How much did we actually predict? Write $x^k=P_k+Q$, with $Q$ of lower degree. Orthogonality gives
 
 ```math
 M_{2k}=\int Q^2\,d\rho+\Delta_1\Delta_2\cdots\Delta_k.
 ```
 
-The first term is already known. At order 30 it leaves only $17{,}283.15078$ to predict. The error of $1.28715$ relative to this amount gives the percentage in the table.
+The first term is already known. At order 32 it leaves only $73{,}985.78$ to predict. The error of $-7.07$ relative to this amount gives the percentage in the table. From order 30 to 32 the relative error in the whole moment went down, while the relative error in the new coefficient went up.
 
-Simply adding two to the last coefficient of the same parity misses $M_{30}$ by $4.99743$. This simpler rule did better at each of the four orders from 20 through 26. Using the predicted $M_{28}$ instead of the exact one increases the nonlinear prediction error in $M_{30}$ to $45.34336$.
+Simply adding two to the last coefficient of the same parity misses $M_{30}$ by $4.99743$ and $M_{32}$ by $16.11630$. This simpler rule did better at each of the four orders from 20 through 26. Using the predicted $M_{28}$ instead of the exact one increases the nonlinear prediction error in $M_{30}$ to $45.34336$.
 
-The next forecast is $\widehat M_{32}\simeq 1{,}223{,}580{,}828.625$. The exact table stops at order 30. Iterating the rule from there would hold $\kappa$ fixed and eventually give $b_{696}$ between $-1.046$ and $-1.045$. A squared link cannot be negative. **The local prediction fails as an all-order law.** The question about the limiting separation survives.
+What if we had kept going from $M_{30}$ without using the calculated $M_{32}$? Iterating the rule holds $\kappa$ fixed at $\kappa_{14}$ and eventually gives $b_{696}$ between $-1.046$ and $-1.045$. A squared link cannot be negative. **The local prediction fails as an all-order law.** The question about the limiting separation survives.
 
 ## From the product to the conductivity
 

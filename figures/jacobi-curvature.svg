@@ -11,25 +11,28 @@
 <text x="652" y="71.00000000000003" text-anchor="start" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">Thesis  0.215</text>
 <path d="M75 228.48984285166725 H635" stroke="#b44224" stroke-width="1.8" stroke-linecap="round" fill="none" stroke-dasharray="6 6"/>
 <text x="652" y="234.48984285166725" text-anchor="start" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#b44224">Network  0.192</text>
-<path d="M118.00 173.97 L213.00 147.91 L308.00 113.06 L403.00 94.44 L498.00 86.61 L593.00 82.60" stroke="#006e70" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<path d="M118.00 173.97 L197.00 147.91 L276.00 113.06 L355.00 94.44 L434.00 86.61 L513.00 82.60 L592.00 87.93" stroke="#006e70" stroke-width="2.8" stroke-linecap="round" fill="none"/>
 <circle cx="118" cy="173.97059760289883" r="6" fill="#006e70"/>
 <text x="118" y="203.97059760289883" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.199433</text>
 <text x="118" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">20</text>
-<circle cx="213" cy="147.91286355337826" r="6" fill="#006e70"/>
-<text x="213" y="177.91286355337826" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.203155</text>
-<text x="213" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">22</text>
-<circle cx="308" cy="113.05895910309108" r="6" fill="#006e70"/>
-<text x="308" y="143.05895910309107" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.208134</text>
-<text x="308" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">24</text>
-<circle cx="403" cy="94.43798678282403" r="6" fill="#006e70"/>
-<text x="403" y="124.43798678282403" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.210795</text>
-<text x="403" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">26</text>
-<circle cx="498" cy="86.60770147612021" r="6" fill="#006e70"/>
-<text x="498" y="116.60770147612021" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.211913</text>
-<text x="498" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">28</text>
-<circle cx="593" cy="82.59883419462156" r="6" fill="#006e70"/>
-<text x="593" y="112.59883419462156" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.212486</text>
-<text x="593" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">30</text>
+<circle cx="197" cy="147.91286355337826" r="6" fill="#006e70"/>
+<text x="197" y="177.91286355337826" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.203155</text>
+<text x="197" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">22</text>
+<circle cx="276" cy="113.05895910309108" r="6" fill="#006e70"/>
+<text x="276" y="143.05895910309107" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.208134</text>
+<text x="276" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">24</text>
+<circle cx="355" cy="94.43798678282403" r="6" fill="#006e70"/>
+<text x="355" y="124.43798678282403" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.210795</text>
+<text x="355" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">26</text>
+<circle cx="434" cy="86.60770147612021" r="6" fill="#006e70"/>
+<text x="434" y="116.60770147612021" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.211913</text>
+<text x="434" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">28</text>
+<circle cx="513" cy="82.59883419462156" r="6" fill="#006e70"/>
+<text x="513" y="112.59883419462156" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.212486</text>
+<text x="513" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">30</text>
+<circle cx="592" cy="87.93490477264538" r="6" fill="#006e70"/>
+<text x="592" y="117.93490477264538" text-anchor="middle" font-size="17" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#006e70">0.211724</text>
+<text x="592" y="266" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#163349">32</text>
 <path d="M75 243 H635" stroke="#405e6c" stroke-width="1.5" stroke-linecap="round" fill="none"/>
 <text x="355" y="295" text-anchor="middle" font-size="18" font-weight="400" font-family="Libertinus Serif, Georgia, serif" fill="#405e6c">Highest moment order used</text>
 </svg>

@@ -238,19 +238,19 @@ def current_chain():
 def localization():
     from localization import coefficients, curvature
     from moments import table
-    b = coefficients(table()[:16])
+    b = coefficients(table())
     begin(306)
     text(26, 31, 'Odd and even coefficients after subtracting the linear growth', 22, INK, 'start', 700)
-    x = lambda n: 112 + 91*(n-9)
+    x = lambda n: 112 + 78*(n-9)
     y = lambda r: 244 - 695*(float(r)-1.10)
     for r in (1.10, 1.15, 1.20, 1.25, 1.30, 1.35):
         path(f'M81 {y(r)} H687')
         text(67, y(r)+6, f'{r:.2f}', 17, MUTE, 'end')
-    for n in range(9, 16):
+    for n in range(9, len(b)):
         text(x(n), 268, str(n), 18)
     text(385, 295, 'Coefficient index n', 18, MUTE)
     for first, color, label in [(9, TEAL, 'Odd'), (10, RED, 'Even')]:
-        points = [(x(n), y(b[n]-n), float(b[n]-n)) for n in range(first,16,2)]
+        points = [(x(n), y(b[n]-n), float(b[n]-n)) for n in range(first,len(b),2)]
         path('M'+' L'.join(f'{u:.2f} {v:.2f}' for u,v,_ in points), color, 2.8)
         for u,v,z in points:
             if first == 9:
@@ -263,7 +263,7 @@ def localization():
 
     begin(313)
     text(26, 31, 'Separation estimated from three consecutive coefficients', 22, INK, 'start', 700)
-    x = lambda n: 118 + 95*(n-9)
+    x = lambda n: 118 + 79*(n-9)
     y = lambda k: 240 - 7000*(float(k)-0.19)
     for k in (0.19, 0.20, 0.21):
         text(63, y(k)+6, f'{k:.2f}', 17, MUTE, 'end')
@@ -271,7 +271,7 @@ def localization():
     for ref,label in [(0.215, 'Thesis'), (1/(2*2.609), 'Network')]:
         path(f'M75 {y(ref)} H635', RED, 1.8, True)
         text(652, y(ref)+6, f'{label}  {ref:.3f}', 18, RED, 'start')
-    points = [(x(n), y(curvature(b,n)), float(curvature(b,n))) for n in range(9,15)]
+    points = [(x(n), y(curvature(b,n)), float(curvature(b,n))) for n in range(9,len(b)-1)]
     path('M'+' L'.join(f'{u:.2f} {v:.2f}' for u,v,_ in points), TEAL, 2.8)
     for n,(u,v,z) in enumerate(points,9):
         dot(u, v, TEAL, 6)

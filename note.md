@@ -113,15 +113,17 @@ $$
 M_{2j}=\frac{1}{2^{2j+1}}\sum_d\frac{C_j(d)}{d^2}.
 $$
 
-Removing the current chord allows us to use the same matrix for many insertions. Rotations, reflections and a separate summation over adjacent pairs reduce the work further. For $M_{28}$ the 8,846 determinant sums give $17{,}806{,}091.599501728793\ldots$ The numerator and denominator of the fraction have 7,525 and 7,517 digits, respectively.
+Removing the current chord allows us to use the same matrix for many insertions. Rotations, reflections and a separate summation over adjacent pairs reduce the work further. The counts include the correction terms. Each update counts a weighted placement before combining equal determinants.
 
-| Work | $M_{28}$ | $M_{30}$ |
-|:--|--:|--:|
-| Naive diagrams | 6.19 quadrillion | 191.90 quadrillion |
-| Reduced matrix evaluations | 1.485 trillion | 39.992 trillion |
-| Weighted updates | 607 trillion | 18.75 quadrillion |
+| Calculation | $M_{28}$ | $M_{30}$ | $M_{32}$ |
+|:--|--:|--:|--:|
+| Naive diagrams | $6.19\times10^{15}$ | $1.919\times10^{17}$ | $6.33\times10^{18}$ |
+| Matrix evaluations | $1.485\times10^{12}$ | $3.999\times10^{13}$ | $1.158\times10^{15}$ |
+| Weighted updates | $6.07\times10^{14}$ | $1.875\times10^{16}$ | $6.165\times10^{17}$ |
+| Determinant sums | 8,846 | 17,495 | 34,646 |
+| Moment (rounded) | 17,806,091.600 | 143,324,850.567 | 1,223,580,835.694 |
 
-The counts include the smaller correction terms. Each update counts a weighted placement before combining equal determinants. For $M_{30}$ the 17,495 determinant sums give $143{,}324{,}850.566692717251\ldots$. The following bounds use only the moments through $M_{28}$.
+In lowest terms the numerator of $M_{32}$ has 29,761 digits and the denominator has 29,752. The following bounds use only the moments through $M_{28}$.
 
 # Does the conductivity have to increase?
 
@@ -191,6 +193,6 @@ The difficulty persists at any finite order. For a density $g$ on the positive h
 
 Replacing the density in a sufficiently small neighborhood of zero by any bounded nonnegative profile makes an arbitrarily small change in the moments. Small changes in the weights of the chosen intervals then compensate it exactly, keeping all weights positive.
 
-A finite list of diagrams giving these derivatives can therefore constrain the shape of the absorption band very accurately and still leave the large-$s$ part of the Schwinger integral undetermined. Including $M_{30}$ leaves this difficulty with us.
+A finite list of diagrams giving these derivatives can therefore constrain the shape of the absorption band very accurately and still leave the large-$s$ part of the Schwinger integral undetermined. Including $M_{30}$ and $M_{32}$ leaves this difficulty with us.
 
 We know how to calculate the probability for an electron to tunnel at a saddle point. What I would like to calculate is the contribution to the current correlation from an electron which has passed a great many such points and returns to the vicinity of its starting point. How does the interference of the returning waves change the absorption as $\omega$ goes to zero?

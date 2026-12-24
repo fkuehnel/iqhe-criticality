@@ -40,7 +40,7 @@
 #show figure.caption: set text(size: 10.2pt, fill: slate)
 #show figure.caption: set par(justify: false, leading: .45em)
 #show figure: set block(above: 10pt, below: 10pt)
-#set table(inset: (x: 10pt, y: 3pt), stroke: none,
+#set table(inset: (x: 10pt, y: 4.5pt), stroke: none,
   fill: (_, row) => if row == 0 { ink } else if calc.odd(row) { rgb("#eff6f5") })
 #show table.cell.where(y: 0): set text(white, weight: "bold")
 #show table: set text(size: 11pt)
