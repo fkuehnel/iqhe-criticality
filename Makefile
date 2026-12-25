@@ -5,6 +5,7 @@ all: check pdf
 
 check:
 	$(PYTHON) -B checks/moments.py
+	$(PYTHON) -B checks/mixed.py
 	$(PYTHON) -B checks/drift.py
 	$(PYTHON) -B checks/rise.py
 	$(PYTHON) -B checks/work.py

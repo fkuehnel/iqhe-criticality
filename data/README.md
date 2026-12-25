@@ -1,6 +1,8 @@
 # Conductivity moments in the lowest Landau level
 
-The data refer to the longitudinal intraband conductivity of noninteracting, nondegenerate electrons in a delta-correlated Gaussian potential. The energy average extends over the lowest Landau level. We use the normalization of [Kuehnel, Pryadko and Dykman, Phys. Rev. B **63**, 165326 (2001)](https://doi.org/10.1103/PhysRevB.63.165326). The eight entries from $M_0$ through $M_{14}$ are the moments of [Eq. (32)](https://arxiv.org/pdf/cond-mat/0008416#page=7). Nine additional moments extend the calculation through $M_{32}$.
+For moments of both the energy difference and the midpoint energy, see the [mixed current moments](mixed/README.md) for white and smooth disorder.
+
+The ordinary frequency moments below refer to the longitudinal intraband conductivity of noninteracting, nondegenerate electrons in a delta-correlated Gaussian potential. The energy average extends over the lowest Landau level. We use the normalization of [Kuehnel, Pryadko and Dykman, Phys. Rev. B **63**, 165326 (2001)](https://doi.org/10.1103/PhysRevB.63.165326). The eight entries from $M_0$ through $M_{14}$ are the moments of [Eq. (32)](https://arxiv.org/pdf/cond-mat/0008416#page=7). Nine additional moments extend the calculation through $M_{32}$.
 
 ## Reading the files
 
@@ -14,7 +16,7 @@ $$
 
 For example, [m2.tsv](bins/m2.tsv) gives $(4-4/4)/8=3/8$. The [order-28 file](bins/m28.tsv) has 8,846 rows of data. Before publication I checked the hashes of the 175 saved parts of the order-28 run, reassembled both columns and compared the integer reduction with an independent PARI/GP sum. This repository begins with the assembled columns. It omits the production checkpoints and the CUDA enumeration.
 
-At order 30 the calculation combined the two current contributions before storage. The [order-30 file](bins/m30.tsv) therefore gives a single signed integer $P_d+U_d$ per determinant. The 17,495 signed sums give $M_{30}=143{,}324{,}850.566692717251\ldots$. The reduced numerator has 14,889 digits and the denominator has 14,881. I checked all 2,351 parts and reduced the sum both by adding fractions and by forming a common denominator. An independent PARI/GP sum gave the same fraction.
+At order 30 the original frequency calculation combined the two current contributions before storage. The [order-30 file](bins/m30.tsv) therefore gives a single signed integer $P_d+U_d$ per determinant. The 17,495 signed sums give $M_{30}=143{,}324{,}850.566692717251\ldots$. The reduced numerator has 14,889 digits and the denominator has 14,881. I checked all 2,351 parts and reduced the sum both by adding fractions and by forming a common denominator. An independent PARI/GP sum gave the same fraction.
 
 ### Order 32
 
@@ -26,8 +28,9 @@ Starting from the published columns, I obtained the same fraction by adding the 
 
 ## What the programs check
 
-From the top directory, `make check` runs five programs offline with the Python standard library.
+From the top directory, `make check` runs six programs offline with the Python standard library.
 
+- [mixed.py](../checks/mixed.py) recovers all 203 entries in the two [mixed tables](mixed/README.md) and checks the white frequency projections against the original sums.
 - [moments.py](../checks/moments.py) forms a common denominator from the least common multiple of the determinants. It checks the cancellations, the highest determinant and every reduced fraction.
 - [localization.py](../checks/localization.py) recovers the Jacobi coefficients from the exact fractions, reproduces the [predictions](../localization-hypothesis.md#predicting-the-next-moment) and checks where iterating the prediction first gives a negative squared coefficient.
 - [drift.py](../checks/drift.py) differentiates the classical velocity, evaluates the Gaussian pairings symbolically and checks the lower bound, including an equality case. It sums the quantum pairings directly through $M_4$.

@@ -19,6 +19,10 @@ The [exact fractions](data/moments.tsv) now extend through **$M_{32}=1{,}223{,}5
 
 The [work counts](checks/work.py) include the correction terms. Each weighted update counts a placement before combining terms with the same determinant. The [data notes](data/README.md) describe how I checked the sums.
 
+## Where in the Landau level does a transition occur?
+
+The [mixed current moments](data/mixed/README.md) keep track of the midpoint energy as well as the frequency. The [tables](data/mixed/values.md) give all even powers through total degree 30 for white disorder and 20 for smooth disorder. The white table also includes the original frequency moment at order 32.
+
 ## A hypothesis for future work
 
 [Is there a signature of integer quantum Hall localization in the conductivity moments?](localization-hypothesis.md) In 2001 we used the localization exponent to reconstruct the conductivity. Could we go the other way and recover that exponent from the moments? The first question is whether the separation we see between odd and even orders persists.
